@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Local settings and API keys
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local SQLite database
+db.sqlite3
